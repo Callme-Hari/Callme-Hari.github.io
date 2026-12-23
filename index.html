@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harish Kumar S — Data Analyst & AI Automation</title>
+<meta name="description" content="Harish Kumar S, Data Analyst at Zepto. SQL, Python, Power BI, Looker Studio, Google Sheets automation and AI dashboards.">
+<style>
+:root{--bg:#050816;--bg2:#0a1024;--ink:#f1f5ff;--muted:#a9b6d3;--line:rgba(255,255,255,.10);--glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);--blue:#38bdf8;--violet:#a78bfa;--pink:#f472b6;--green:#34d399;--grad:linear-gradient(120deg,var(--blue),var(--violet) 55%,var(--pink));--radius:22px;--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}::selection{background:rgba(56,189,248,.35)}b,strong{color:#fff}
+.aurora{position:fixed;inset:0;z-index:-3;background:radial-gradient(900px 520px at 12% -5%,rgba(56,189,248,.28),transparent 60%),radial-gradient(820px 500px at 92% 8%,rgba(167,139,250,.26),transparent 60%),radial-gradient(760px 560px at 55% 105%,rgba(244,114,182,.16),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2) 45%,var(--bg))}
+.grid-overlay{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+#cursorGlow{position:fixed;z-index:-1;width:520px;height:520px;border-radius:50%;pointer-events:none;left:0;top:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(56,189,248,.16),rgba(167,139,250,.10) 40%,transparent 68%);opacity:0;transition:opacity .4s}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+nav{position:sticky;top:14px;z-index:50;margin-top:14px}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 20px;border-radius:18px;background:rgba(10,16,36,.55);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(150%);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.logo{font-weight:800;font-size:21px}.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:6px;flex-wrap:wrap}.nav-links a{padding:8px 14px;border-radius:999px;color:var(--muted);font-size:15px;font-weight:600;transition:.25s}.nav-links a:hover{color:#fff;background:var(--glass2)}
+.nav-cta{padding:9px 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;font-size:15px;box-shadow:0 10px 30px rgba(124,93,250,.35)}
+.hero{padding:76px 0 20px}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600;background:var(--glass);border:1px solid var(--line);color:#dbe7ff}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);animation:pulse 2.2s infinite}@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(42px,7.5vw,78px);line-height:1.04;letter-spacing:-.03em;margin:26px 0 20px;font-weight:850}
+h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:780px}
+.btns{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}.btn{padding:13px 24px;border-radius:14px;font-weight:700;transition:.25s;display:inline-block}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:0 14px 36px rgba(124,93,250,.38)}.btn.ghost{background:var(--glass);border:1px solid var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.card{position:relative;border-radius:var(--radius);padding:26px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(140%);transition:transform .3s,border-color .3s,background .3s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent)}
+.card:hover{transform:translateY(-4px);background:var(--glass2);border-color:rgba(255,255,255,.2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:48px 0 8px}
+.num{font-size:38px;font-weight:850;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-label{color:var(--muted);margin-top:4px}
+section{padding:56px 0 8px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:800;color:var(--blue)}
+h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.02em;margin:8px 0 14px}.sub{color:var(--muted);max-width:760px;margin-bottom:28px}
+/* marquee */
+.marquee{margin:44px 0 4px;overflow:hidden;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);padding:13px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:14px;width:max-content;animation:scroll 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.mq{white-space:nowrap;font-weight:700;color:#cfe2ff}.mq i{font-style:normal;color:var(--pink);margin-right:14px}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.bento .card{padding:24px}.bento h3{font-size:19px;margin-bottom:8px}.bento p{color:var(--muted);font-size:15.5px}
+.b-wide{grid-column:span 2}.b-tall{grid-row:span 2}
+.bento .big{font-size:30px;font-weight:850;line-height:1.2}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:rgba(56,189,248,.12);color:#7dd3fc;border:1px solid rgba(56,189,248,.28);margin-bottom:14px}
+/* dashboard mock */
+.dash{padding:0}
+.dash-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:20px 24px;border-bottom:1px solid var(--line)}
+.dash-head h3{font-size:19px}.dash-head p{color:var(--muted);font-size:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{font:inherit;font-weight:700;font-size:14px;color:var(--muted);background:var(--glass);border:1px solid var(--line);padding:8px 16px;border-radius:999px;cursor:pointer;transition:.25s}
+.tab:hover{color:#fff}.tab[aria-pressed="true"]{background:var(--grad);color:#fff;border-color:transparent}
+.chart-wrap{position:relative;padding:18px 14px 8px}
+canvas#chart{width:100%;height:300px;display:block;cursor:crosshair}
+#tooltip{position:absolute;pointer-events:none;background:rgba(8,12,28,.94);border:1px solid rgba(125,211,252,.45);border-radius:10px;padding:7px 11px;font-size:13.5px;font-weight:700;opacity:0;transition:opacity .15s;white-space:nowrap;z-index:3}
+.dash-foot{display:flex;gap:26px;flex-wrap:wrap;padding:14px 24px 22px;color:var(--muted);font-size:14.5px}
+.dash-foot b{font-size:19px}
+/* terminal */
+.terminal{background:rgba(4,8,20,.82);border:1px solid rgba(125,211,252,.28);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.term-head{display:flex;align-items:center;gap:8px;padding:13px 18px;border-bottom:1px solid var(--line);color:var(--muted);font-size:14px;font-weight:600}
+.tdot{width:12px;height:12px;border-radius:50%}.r{background:#f87171}.y{background:#fbbf24}.g{background:#34d399}
+.term-body{padding:22px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;min-height:230px}
+.term-body .prompt{color:var(--green);font-weight:700}
+#sqlText{color:#dbeafe;white-space:pre-wrap;word-break:break-word}
+.caret{display:inline-block;width:9px;height:18px;background:var(--blue);vertical-align:-3px;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+#sqlResult{margin-top:18px;color:#a7f3d0;white-space:pre-wrap;opacity:0;transition:opacity .5s}
+#sqlResult.show{opacity:1}
+/* case studies */
+.case{margin-bottom:18px}.case h3{font-size:22px;margin-bottom:16px}
+.pmr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pmr div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:18px}
+.pmr h4{text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;margin-bottom:8px}
+.pmr .p h4{color:var(--pink)}.pmr .m h4{color:var(--blue)}.pmr .res h4{color:var(--green)}
+.pmr p{color:var(--muted);font-size:15.5px}
+.arrow{text-align:center;color:var(--violet);font-size:20px;margin:4px 0}
+/* timeline */
+.timeline{position:relative;margin-left:8px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--blue),var(--violet),var(--pink));opacity:.75}
+.job{position:relative;margin-bottom:22px}.job::before{content:"";position:absolute;left:-34px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--blue);box-shadow:0 0 18px rgba(56,189,248,.65)}
+.job:nth-child(2)::before{border-color:var(--violet)}.job:nth-child(3)::before{border-color:var(--pink)}
+.date{color:#7dd3fc;font-weight:700;font-size:14.5px}.job h3{font-size:21px;margin:5px 0 10px}
+.job ul{padding-left:20px;color:var(--muted)}.job li{margin:5px 0}
+/* filters + projects */
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(295px,1fr));gap:18px}
+.grid h3{font-size:20px;margin-bottom:10px}.grid p{color:var(--muted)}.grid a{color:var(--blue);font-weight:600}
+.proj{transition:opacity .35s,transform .35s}.proj.hide{display:none}
+.skills{display:flex;flex-wrap:wrap;gap:11px}
+.pill{padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px;background:var(--glass);border:1px solid var(--line);transition:.25s}
+.pill:hover{transform:translateY(-2px);border-color:rgba(125,211,252,.5)}
+.pill.hot{background:linear-gradient(120deg,rgba(56,189,248,.18),rgba(167,139,250,.18));border-color:rgba(125,211,252,.4)}
+.contact-card{text-align:center;padding:52px 30px}.contact-card h2{margin-bottom:14px}.contact-card .lead{margin:0 auto}.contact-card .btns{justify-content:center}
+footer{padding:44px 0 38px;color:#8b99bb;border-top:1px solid var(--line);margin-top:64px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}
+footer a{color:#c7d4f2;font-weight:600}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.bento{grid-template-columns:repeat(2,1fr)}.pmr{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}}
+@media(max-width:640px){.hero{padding-top:52px}.nav-links a{padding:7px 10px;font-size:14px}.timeline{padding-left:26px}.job::before{left:-26px}.bento{grid-template-columns:1fr}.b-wide{grid-column:span 1}canvas#chart{height:230px}.contact-card{padding:40px 20px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.dot,.caret{animation:none}.marquee-track{animation:none;flex-wrap:wrap;width:auto}#cursorGlow{display:none}}
+</style>
+</head>
+<body>
+<div class="aurora"></div><div class="grid-overlay"></div><div id="cursorGlow" aria-hidden="true"></div>
+<div class="wrap">
+<nav><div class="nav-inner">
+  <div class="logo">Harish<span>.</span></div>
+  <div class="nav-links"><a href="#dashboard">Dashboard</a><a href="#cases">Case Studies</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a></div>
+  <a class="nav-cta" href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero">
+  <span class="badge"><span class="dot"></span> Bengaluru, India · Data Analyst @ Zepto</span>
+  <h1>Harish Kumar S<br><span class="grad">Data Analyst &amp;<br>AI Automation</span></h1>
+  <p class="lead">I turn messy operational data into automated dashboards and decisions — SQL/Python pipelines, Power BI &amp; Looker Studio reporting, Google Sheets automation, and AI-powered analytics that save hours every week.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:harishkumars176@gmail.com">Email me</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/hari5h-kumar-s" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/Callme-Hari" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://www.instagram.com/learn.with.harish" target="_blank" rel="noopener">Learn with Harish</a>
+  </div>
+
+  <div class="stats" id="stats">
+    <div class="card reveal"><div class="num" data-count="2.9" data-decimals="1" data-suffix=" yrs">0</div><div class="stat-label">Analytics &amp; software experience</div></div>
+    <div class="card reveal"><div class="num" data-count="40" data-prefix="−" data-suffix="%">0</div><div class="stat-label">Manual reporting effort via automated pipelines</div></div>
+    <div class="card reveal"><div class="num" data-count="25" data-prefix="+" data-suffix="%">0</div><div class="stat-label">Operational efficiency from AI footfall analytics</div></div>
+    <div class="card reveal"><div class="num" data-count="1000" data-suffix="+">0</div><div class="stat-label">Daily entries processed in computer-vision system</div></div>
+  </div>
+
+  <div class="marquee" aria-label="Skills marquee"><div class="marquee-track" id="mqTrack"></div></div>
+</header>
+
+<section id="about">
+  <div class="eyebrow">At a glance</div><h2>The bento version</h2>
+  <div class="bento">
+    <article class="card b-wide reveal"><span class="tag">Now</span><div class="big">Data Analyst @ Zepto</div><p>Demand forecasting, delivery-partner payout automation, and predictive dashboards for delivery time, cost efficiency and fleet performance — since Apr 2025.</p></article>
+    <article class="card reveal"><span class="tag">Superpower</span><h3>Automating regular work</h3><p>Sheets + Apps Script + SQL/Python pipelines that replace repetitive manual reporting.</p></article>
+    <article class="card reveal"><span class="tag">Based in</span><h3>Bengaluru, India</h3><p>Open to Data / Business Analyst &amp; analytics-automation roles, work-from-office in Bengaluru.</p></article>
+    <article class="card reveal"><span class="tag">Teaching</span><h3>Learn with Harish</h3><p>Daily Sheets tricks, DSA &amp; SQL interview problems in 30 seconds on Instagram &amp; YouTube Shorts.</p></article>
+    <article class="card b-wide reveal"><span class="tag">Toolbox</span><h3>SQL · Python · Power BI · Looker Studio</h3><p>Plus Google Sheets automation, Apps Script, Pandas, Excel (Intermediate), JavaScript/React and OpenCV/YOLOv8 for computer-vision analytics.</p></article>
+    <article class="card reveal"><span class="tag">Education</span><h3>B.E. Information Science</h3><p>BMS Institute of Technology and Management, 2020–2023.</p></article>
+  </div>
+</section>
+
+<section id="dashboard">
+  <div class="eyebrow">Interactive demo</div><h2>Try the dashboard</h2>
+  <p class="sub">This is the kind of operations dashboard I build. Switch metrics and hover the chart — <b>illustrative sample data only</b>, not company data.</p>
+  <div class="card dash reveal">
+    <div class="dash-head">
+      <div><h3>Operations KPI Monitor</h3><p>Weekly trend · sample data</p></div>
+      <div class="tabs" role="group" aria-label="Choose metric">
+        <button class="tab" data-metric="delivery" aria-pressed="true">Delivery time</button>
+        <button class="tab" data-metric="cost" aria-pressed="false">Cost / order</button>
+        <button class="tab" data-metric="fleet" aria-pressed="false">Fleet utilisation</button>
+      </div>
+    </div>
+    <div class="chart-wrap"><canvas id="chart" aria-label="Animated sample KPI chart"></canvas><div id="tooltip"></div></div>
+    <div class="dash-foot"><span>Latest: <b id="dashLatest">—</b></span><span>Change vs first week: <b id="dashChange">—</b></span><span id="dashNote"></span></div>
+  </div>
+</section>
+
+<section id="terminal">
+  <div class="eyebrow">Live typing</div><h2>SQL, the way I write it</h2>
+  <p class="sub">Watch a real query pattern from my work type itself — then return the answer.</p>
+  <div class="terminal reveal">
+    <div class="term-head"><span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span><span style="margin-left:8px">harish@analytics: ~/queries</span></div>
+    <div class="term-body"><span class="prompt">sql&gt; </span><span id="sqlText"></span><span class="caret" aria-hidden="true"></span><div id="sqlResult"></div></div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="eyebrow">Proof of work</div><h2>Case studies</h2>
+  <p class="sub">Every project, in the order managers actually care about: problem, method, result.</p>
+
+  <article class="card case reveal"><span class="tag">Zepto · Automation</span>
+    <h3>Automating delivery-partner payouts &amp; reporting</h3>
+    <div class="pmr">
+      <div class="p"><h4>Problem</h4><p>Manual reporting and payout calculations ate hours every week and were error-prone at delivery scale.</p></div>
+      <div class="m"><h4>Method</h4><p>Batch-processing engine using GPS telemetry &amp; geofencing, plus automated SQL/Python pipelines feeding predictive dashboards.</p></div>
+      <div class="res"><h4>Result</h4><p>Manual reporting effort cut by <b>40%</b>; recommendations presented to senior leaders.</p></div>
+    </div></article>
+
+  <article class="card case reveal"><span class="tag">Café Coffee Day · Computer Vision</span>
+    <h3>AI footfall analytics for café operations</h3>
+    <div class="pmr">
+      <div class="p"><h4>Problem</h4><p>No reliable view of customer footfall patterns to plan staffing and operations.</p></div>
+      <div class="m"><h4>Method</h4><p>Computer-vision footfall system with batch data pipelines, cohort analysis and Apps Script dashboards.</p></div>
+      <div class="res"><h4>Result</h4><p><b>1000+ daily entries</b> processed; operational efficiency improved by <b>25%</b>.</p></div>
+    </div></article>
+
+  <article class="card case reveal"><span class="tag">Project · YOLOv8</span>
+    <h3>Object detection &amp; measurement system</h3>
+    <div class="pmr">
+      <div class="p"><h4>Problem</h4><p>Measuring and retrieving object data manually was slow and inconsistent.</p></div>
+      <div class="m"><h4>Method</h4><p>YOLOv8 detection with structured logging (Jan 2022 – May 2023).</p></div>
+      <div class="res"><h4>Result</h4><p><b>90% accuracy at 30 FPS</b>; data retrieval time reduced by <b>50%</b>.</p></div>
+    </div></article>
+</section>
+
+<section id="experience">
+  <div class="eyebrow">Career</div><h2>Experience</h2>
+  <div class="timeline">
+    <article class="job card reveal"><div class="date">Apr 2025 — Present · Bengaluru</div><h3>Data Analyst — Zepto</h3>
+      <ul><li>ML demand forecasting and route-optimisation support for delivery operations.</li>
+      <li>Batch-processing engine using GPS telemetry &amp; geofencing to automate delivery-partner payouts.</li>
+      <li>Automated SQL/Python pipelines cutting manual reporting effort by <b>40%</b>.</li>
+      <li>Predictive dashboards for delivery time, cost efficiency and fleet performance; presented recommendations to senior leaders.</li></ul></article>
+    <article class="job card reveal"><div class="date">Jan 2024 — Mar 2025 · Bengaluru</div><h3>Software Engineer — Café Coffee Day</h3>
+      <ul><li>AI footfall analytics / computer vision processing <b>1000+ daily entries</b>, improving operational efficiency by <b>25%</b>.</li>
+      <li>Batch data pipelines and customer cohort / retention analysis.</li>
+      <li>Dashboards with Google Apps Script, JavaScript, HTML &amp; CSS.</li></ul></article>
+    <article class="job card reveal"><div class="date">Aug — Oct 2022 · Bengaluru</div><h3>Full-Stack Intern — Compsoft Technologies</h3>
+      <ul><li>Web app serving <b>500+ users</b>; page load −30%, backend API response −40%.</li>
+      <li>15+ React components and backend APIs.</li></ul></article>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="eyebrow">Selected work</div><h2>Projects &amp; content</h2>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="tab filter" data-filter="all" aria-pressed="true">All</button>
+    <button class="tab filter" data-filter="analytics" aria-pressed="false">Analytics</button>
+    <button class="tab filter" data-filter="automation" aria-pressed="false">Automation</button>
+    <button class="tab filter" data-filter="ai" aria-pressed="false">AI / CV</button>
+    <button class="tab filter" data-filter="content" aria-pressed="false">Content</button>
+  </div>
+  <div class="grid" id="projectGrid">
+    <article class="card proj reveal" data-cat="ai analytics"><span class="tag">Computer Vision</span><h3>🎯 Object Detection &amp; Measurement</h3><p>YOLOv8 system, <b>90% accuracy at 30 FPS</b>, structured logging, data retrieval −50%. Jan 2022 – May 2023.</p></article>
+    <article class="card proj reveal" data-cat="content analytics"><span class="tag">Content</span><h3>📊 Learn with Harish</h3><p>Daily Sheets tricks, DSA &amp; SQL interview problems on Instagram <a href="https://www.instagram.com/learn.with.harish" target="_blank" rel="noopener">@learn.with.harish</a> and YouTube Shorts — teaching the shortcuts I use at work.</p></article>
+    <article class="card proj reveal" data-cat="automation analytics"><span class="tag">Automation</span><h3>🤖 AI Automation Dashboards</h3><p>Sheets + Apps Script dashboards automating regular reporting, payout and KPI tracking for operations teams.</p></article>
+    <article class="card proj reveal" data-cat="analytics automation"><span class="tag">Analytics</span><h3>📈 Predictive Operations Dashboards</h3><p>Delivery time, cost efficiency and fleet-performance dashboards supporting day-to-day decisions at Zepto.</p></article>
+    <article class="card proj reveal" data-cat="ai analytics"><span class="tag">AI / CV</span><h3>☕ AI Footfall Analytics</h3><p>Computer-vision footfall counting at Café Coffee Day — 1000+ daily entries, +25% operational efficiency.</p></article>
+    <article class="card proj reveal" data-cat="automation"><span class="tag">Automation</span><h3>⚙️ SQL/Python Reporting Pipelines</h3><p>Automated pipelines replacing manual reports — 40% less manual effort, fresher numbers every morning.</p></article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow">Toolbox</div><h2>Skills</h2>
+  <div class="skills reveal">
+    <span class="pill hot">SQL (8/10)</span><span class="pill hot">Python</span><span class="pill hot">Power BI</span>
+    <span class="pill hot">Looker Studio</span><span class="pill hot">Google Sheets Automation</span>
+    <span class="pill">Pandas</span><span class="pill">MS Excel (Intermediate)</span><span class="pill">Google Apps Script</span>
+    <span class="pill">JavaScript</span><span class="pill">HTML / CSS</span><span class="pill">React</span>
+    <span class="pill">ETL Pipelines</span><span class="pill">KPI Dashboards</span><span class="pill">OpenCV / YOLOv8</span>
+    <span class="pill">MySQL</span><span class="pill">Git</span><span class="pill">Docker</span>
+  </div>
+</section>
+
+<section id="education">
+  <div class="eyebrow">Background</div><h2>Education</h2>
+  <article class="card reveal"><h3>B.E. Information Science &amp; Engineering</h3>
+  <p style="color:var(--muted)">BMS Institute of Technology and Management, Bengaluru · 2020 – 2023</p></article>
+</section>
+
+<section id="contact">
+  <div class="card contact-card reveal">
+    <div class="eyebrow">Get in touch</div><h2>Let's build something with data</h2>
+    <p class="lead">Open to Data Analyst / Business Analyst / Analytics Automation roles in Bengaluru.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:harishkumars176@gmail.com">harishkumars176@gmail.com</a>
+      <a class="btn ghost" href="tel:+918618185179">+91 86181 85179</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/hari5h-kumar-s" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Harish Kumar S · Bengaluru, India</div>
+  <div>Built with data, coffee and automation · <a href="https://github.com/Callme-Hari" target="_blank" rel="noopener">GitHub</a></div>
+</footer>
+</div>
+
+<script>
+(function(){
+"use strict";
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* reveal */
+var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)||reduced){els.forEach(function(e){e.classList.add('in')});}
+else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});}
+
+/* cursor glow */
+var glow=document.getElementById('cursorGlow');
+if(glow&&!reduced&&window.matchMedia('(pointer:fine)').matches){
+  window.addEventListener('pointermove',function(e){glow.style.opacity='1';glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';},{passive:true});
+  document.addEventListener('mouseleave',function(){glow.style.opacity='0';});
+}
+
+/* marquee */
+var skills=['SQL','Python','Power BI','Looker Studio','Google Sheets Automation','Pandas','Apps Script','ETL Pipelines','KPI Dashboards','OpenCV / YOLOv8','React','Excel'];
+var track=document.getElementById('mqTrack'),html='';
+for(var r=0;r<2;r++){skills.forEach(function(s){html+='<span class="mq"><i>✦</i>'+s+'</span>';});}
+track.innerHTML=html;
+
+/* count-up stats */
+function animateCount(el){
+  var target=parseFloat(el.dataset.count),dec=parseInt(el.dataset.decimals||'0',10),
+      pre=el.dataset.prefix||'',suf=el.dataset.suffix||'',start=null,dur=1400;
+  if(reduced){el.textContent=pre+target.toFixed(dec)+suf;return;}
+  function step(t){if(!start)start=t;var p=Math.min((t-start)/dur,1),e=1-Math.pow(1-p,3);
+    el.textContent=pre+(target*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);
+}
+var nums=document.querySelectorAll('.num[data-count]');
+if('IntersectionObserver' in window){var cio=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){animateCount(x.target);cio.unobserve(x.target);}})},{threshold:.4});
+nums.forEach(function(n){cio.observe(n)});}else{nums.forEach(animateCount);}
+
+/* interactive dashboard chart (illustrative sample data) */
+var DATA={
+  delivery:{label:'Delivery time',unit:' min',note:'Lower is better — sample trend.',values:[34,33,32,31,30,29,28,27,26,25,24,23]},
+  cost:{label:'Cost / order',unit:' ₹',prefix:'₹',note:'Lower is better — sample trend.',values:[82,80,81,78,76,75,73,72,70,69,67,65]},
+  fleet:{label:'Fleet utilisation',unit:'%',note:'Higher is better — sample trend.',values:[58,61,63,66,68,70,72,74,76,78,80,82]}
+};
+var canvas=document.getElementById('chart'),ctx=canvas.getContext('2d'),tip=document.getElementById('tooltip');
+var current='delivery',progress=0,hover=-1,points=[];
+function fmt(d,v){return (d.prefix||'')+v+(d.prefix?'':d.unit);}
+function resize(){var r=canvas.getBoundingClientRect(),dpr=window.devicePixelRatio||1;
+  canvas.width=r.width*dpr;canvas.height=r.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);draw();}
+function draw(){
+  var w=canvas.getBoundingClientRect().width,h=canvas.getBoundingClientRect().height;
+  var d=DATA[current],vals=d.values,padL=44,padR=18,padT=18,padB=34;
+  var min=Math.min.apply(null,vals),max=Math.max.apply(null,vals),span=(max-min)||1;
+  min-=span*.15;max+=span*.15;
+  ctx.clearRect(0,0,w,h);
+  ctx.font='12px system-ui';ctx.fillStyle='#8b99bb';
+  for(var g=0;g<=4;g++){var gy=padT+(h-padT-padB)*g/4,gv=max-(max-min)*g/4;
+    ctx.strokeStyle='rgba(255,255,255,.07)';ctx.beginPath();ctx.moveTo(padL,gy);ctx.lineTo(w-padR,gy);ctx.stroke();
+    ctx.textAlign='right';ctx.fillText(fmt(d,Math.round(gv)),padL-8,gy+4);}
+  points=vals.map(function(v,i){return{x:padL+(w-padL-padR)*i/(vals.length-1),
+    y:padT+(h-padT-padB)*(1-(v-min)/(max-min)),v:v};});
+  ctx.textAlign='center';
+  points.forEach(function(p,i){if(i%2===0)ctx.fillText('W'+(i+1),p.x,h-12);});
+  var shown=Math.max(2,Math.floor(points.length*progress));
+  var grad=ctx.createLinearGradient(padL,0,w-padR,0);
+  grad.addColorStop(0,'#38bdf8');grad.addColorStop(.55,'#a78bfa');grad.addColorStop(1,'#f472b6');
+  ctx.beginPath();points.slice(0,shown).forEach(function(p,i){i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y);});
+  ctx.strokeStyle=grad;ctx.lineWidth=3;ctx.lineJoin='round';ctx.lineCap='round';ctx.stroke();
+  ctx.lineTo(points[shown-1].x,h-padB);ctx.lineTo(points[0].x,h-padB);ctx.closePath();
+  var fill=ctx.createLinearGradient(0,padT,0,h-padB);
+  fill.addColorStop(0,'rgba(124,93,250,.32)');fill.addColorStop(1,'rgba(124,93,250,0)');
+  ctx.fillStyle=fill;ctx.fill();
+  points.slice(0,shown).forEach(function(p,i){
+    ctx.beginPath();ctx.arc(p.x,p.y,i===hover?7:4,0,Math.PI*2);
+    ctx.fillStyle=i===hover?'#fff':'#0a1024';ctx.fill();
+    ctx.strokeStyle='#7dd3fc';ctx.lineWidth=2;ctx.stroke();});
+  document.getElementById('dashLatest').textContent=fmt(d,vals[vals.length-1]);
+  var ch=((vals[vals.length-1]-vals[0])/vals[0]*100).toFixed(1);
+  document.getElementById('dashChange').textContent=(ch>0?'+':'')+ch+'%';
+  document.getElementById('dashNote').textContent=d.note;
+}
+function animateChart(){if(reduced){progress=1;draw();return;}
+  progress=0;var start=null;
+  function step(t){if(!start)start=t;progress=Math.min((t-start)/900,1);draw();
+    if(progress<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);}
+document.querySelectorAll('.tab[data-metric]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.tab[data-metric]').forEach(function(b){b.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');current=btn.dataset.metric;hover=-1;tip.style.opacity='0';animateChart();});
+});
+canvas.addEventListener('pointermove',function(e){
+  var r=canvas.getBoundingClientRect(),x=e.clientX-r.left,best=-1,bd=1e9;
+  points.forEach(function(p,i){var dd=Math.abs(p.x-x);if(dd<bd){bd=dd;best=i;}});
+  hover=best;draw();
+  if(best>=0){tip.textContent='Week '+(best+1)+' · '+DATA[current].label+': '+fmt(DATA[current],points[best].v);
+    tip.style.left=Math.min(points[best].x+14,r.width-170)+'px';
+    tip.style.top=(points[best].y-8)+'px';tip.style.opacity='1';}
+});
+canvas.addEventListener('pointerleave',function(){hover=-1;tip.style.opacity='0';draw();});
+window.addEventListener('resize',resize);resize();animateChart();
+
+/* typing SQL terminal */
+var QUERIES=[
+ {q:"SELECT city,\n       AVG(delivery_minutes) AS avg_delivery,\n       COUNT(*) AS orders\nFROM deliveries\nWHERE order_date >= CURRENT_DATE - 7\nGROUP BY city\nORDER BY avg_delivery;",
+  r:"city       | avg_delivery | orders\n-----------+--------------+-------\nBengaluru  |        23.4  |  18,240\n(1 row · illustrative result)"},
+ {q:"SELECT partner_id,\n       SUM(payout) AS total_payout\nFROM partner_payouts\nWHERE payout_date = CURRENT_DATE\nGROUP BY partner_id\nHAVING SUM(payout) > 0;",
+  r:"partner_id | total_payout\n-----------+-------------\nP-1042     |        ₹1,850\n(automated payout check · illustrative)"}
+];
+var sqlEl=document.getElementById('sqlText'),resEl=document.getElementById('sqlResult'),qi=0;
+function typeQuery(){
+  var item=QUERIES[qi%QUERIES.length];qi++;
+  if(reduced){sqlEl.textContent=item.q;resEl.textContent=item.r;resEl.classList.add('show');return;}
+  sqlEl.textContent='';resEl.textContent='';resEl.classList.remove('show');
+  var i=0;
+  (function tick(){
+    if(i<=item.q.length){sqlEl.textContent=item.q.slice(0,i);i++;
+      setTimeout(tick,item.q[i-1]==='\n'?180:34);}
+    else{setTimeout(function(){resEl.textContent=item.r;resEl.classList.add('show');
+      setTimeout(typeQuery,5200);},650);}
+  })();
+}
+if('IntersectionObserver' in window){var tio=new IntersectionObserver(function(en){
+  en.forEach(function(x){if(x.isIntersecting){typeQuery();tio.disconnect();}});},{threshold:.3});
+  tio.observe(document.querySelector('.terminal'));}else{typeQuery();}
+
+/* filterable projects */
+document.querySelectorAll('.filter').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filter').forEach(function(b){b.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.dataset.filter;
+    document.querySelectorAll('.proj').forEach(function(card){
+      var show=f==='all'||card.dataset.cat.split(' ').indexOf(f)>-1;
+      card.classList.toggle('hide',!show);
+      if(show)card.classList.add('in');
+    });
+  });
+});
+})();
+</script>
+</body>
+</html>
