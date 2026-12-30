@@ -226,8 +226,11 @@ footer a{color:#c7d4f2;font-weight:600}
     <button class="tab filter" data-filter="automation" aria-pressed="false">Automation</button>
     <button class="tab filter" data-filter="ai" aria-pressed="false">AI / CV</button>
     <button class="tab filter" data-filter="content" aria-pressed="false">Content</button>
+    <button class="tab filter" data-filter="design" aria-pressed="false">Product Design</button>
   </div>
   <div class="grid" id="projectGrid">
+    <article class="card proj reveal" data-cat="design"><span class="tag">Figma · Proposal</span><h3>☕ CCD Xpress WhatsApp Ordering + App Splash/Home</h3><p>Interactive Figma prototype proposal: order CCD products from an office-rooftop Xpress café over WhatsApp (menu, customisation, multi-item cart, desk delivery, payment, tracking), plus a botanical-wreath splash screen flowing into a redesigned home with offer carousel. <a href="https://www.figma.com/design/RuAnLn1sA4wC6ozX6IF1O3" target="_blank" rel="noopener">View Figma prototype</a></p></article>
+    <article class="card proj reveal" data-cat="design analytics"><span class="tag">Figma · Proposal</span><h3>🛵 Zepto Transportation Billing + TMS Dashboard</h3><p>Figma prototype proposal for transportation billing and a TMS data dashboard — trip cost, ad-hoc/fixed cost, toll, extra km/run, vendor summary — plus an ad-hoc trip creation request flow from ground team to central team. Sample data. <a href="https://www.figma.com/design/aOliBRNp27xqiSbjQRFqdJ" target="_blank" rel="noopener">View Figma prototype</a></p></article>
     <article class="card proj reveal" data-cat="ai analytics"><span class="tag">Computer Vision</span><h3>🎯 Object Detection &amp; Measurement</h3><p>YOLOv8 system, <b>90% accuracy at 30 FPS</b>, structured logging, data retrieval −50%. Jan 2022 – May 2023.</p></article>
     <article class="card proj reveal" data-cat="content analytics"><span class="tag">Content</span><h3>📊 Learn with Harish</h3><p>Daily Sheets tricks, DSA &amp; SQL interview problems on Instagram <a href="https://www.instagram.com/learn.with.harish" target="_blank" rel="noopener">@learn.with.harish</a> and YouTube Shorts — teaching the shortcuts I use at work.</p></article>
     <article class="card proj reveal" data-cat="automation analytics"><span class="tag">Automation</span><h3>🤖 AI Automation Dashboards</h3><p>Sheets + Apps Script dashboards automating regular reporting, payout and KPI tracking for operations teams.</p></article>
@@ -245,7 +248,7 @@ footer a{color:#c7d4f2;font-weight:600}
     <span class="pill">Pandas</span><span class="pill">MS Excel (Intermediate)</span><span class="pill">Google Apps Script</span>
     <span class="pill">JavaScript</span><span class="pill">HTML / CSS</span><span class="pill">React</span>
     <span class="pill">ETL Pipelines</span><span class="pill">KPI Dashboards</span><span class="pill">OpenCV / YOLOv8</span>
-    <span class="pill">MySQL</span><span class="pill">Git</span><span class="pill">Docker</span>
+    <span class="pill">MySQL</span><span class="pill">Git</span><span class="pill">Docker</span><span class="pill hot">Figma</span><span class="pill">Product Design / Prototyping</span>
   </div>
 </section>
 
@@ -292,7 +295,7 @@ if(glow&&!reduced&&window.matchMedia('(pointer:fine)').matches){
 }
 
 /* marquee */
-var skills=['SQL','Python','Power BI','Looker Studio','Google Sheets Automation','Pandas','Apps Script','ETL Pipelines','KPI Dashboards','OpenCV / YOLOv8','React','Excel'];
+var skills=['SQL','Python','Power BI','Looker Studio','Google Sheets Automation','Pandas','Apps Script','ETL Pipelines','KPI Dashboards','OpenCV / YOLOv8','React','Excel','Figma','Product Design'];
 var track=document.getElementById('mqTrack'),html='';
 for(var r=0;r<2;r++){skills.forEach(function(s){html+='<span class="mq"><i>✦</i>'+s+'</span>';});}
 track.innerHTML=html;
